@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_ver_perfil"
+        android:title="Mi Perfil" />
+    <item
+        android:id="@+id/action_ver_calificaciones"
+        android:title="Ver Calificaciones" />
+    <item
+        android:id="@+id/action_ver_configuracion"
+        android:title="Configuración" />
+</menu>
